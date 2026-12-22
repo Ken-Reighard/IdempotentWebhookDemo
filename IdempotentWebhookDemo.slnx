@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IdempotentWebhookDemo/IdempotentWebhookDemo.csproj" />
+  <Project Path="IdempotentWebhookDemoTest/IdempotentWebhookDemoTest.csproj" />
+</Solution>
